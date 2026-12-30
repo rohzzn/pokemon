@@ -1,5 +1,7 @@
 ![image](https://user-images.githubusercontent.com/47408756/159007940-8c4c44d3-c083-426d-8a18-da38d360ebc9.png)
 
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
+
 ## Pokemon 2D Platformer
 
 Built using Tiled and JavaScript, this game allows you to explore a vibrant and interactive world filled with detailed maps and smooth gameplay. Experience the charm of the Pokémon universe with updated graphics and the ability to move around and interact with various objects.
